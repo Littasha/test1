@@ -1,0 +1,2 @@
+# Optional Blender MCP server; see README for setup.
+mcp-for-blender==2.7.0
