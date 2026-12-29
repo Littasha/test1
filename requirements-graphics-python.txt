@@ -1,0 +1,6 @@
+# Optional external Python tools for image analysis and numerical work.
+# Use a separate Python 3.12-3.14 virtual environment; this does not install into Blender.
+# These pins are not installed or runtime-tested.
+numpy==2.6.0
+scipy==1.18.1
+opencv-python==5.1.0.95
